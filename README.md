@@ -8,6 +8,9 @@
 **Student Code:** DAS003088
 **Internship:** Free Online AI & Data Science Internship
 
+##test link:
+https://ai-registration-assistant.onrender.com/
+
 ## 🔗 Task Link
 
 Task Platform: https://www.freeinternships.in/
