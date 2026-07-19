@@ -11,7 +11,7 @@
 ## 🔗 Task Link
 
 Task Platform: https://www.freeinternships.in/
-Task 1 link:https://www.freeinternships.in/ai-data-science-internship/free-ai-data-science-internship-registration-assistant-ai-ss-001.php#
+
 ## 📖 Project Overview
 
 The AI Registration Assistant is an intelligent conversational chatbot designed to guide students through the internship registration process.
