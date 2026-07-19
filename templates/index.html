@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>AI Registration Assistant</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+```
+
+</head>
+
+<body>
+
+```
+<div class="chat-container">
+
+    <div class="chat-header">
+        <h1>🤖 AI Registration Assistant</h1>
+        <p>Free Online AI & Data Science Internship</p>
+    </div>
+
+    <div id="chat-box" class="chat-box">
+
+        <div class="message bot-message">
+            Hello! 👋 Welcome to the AI Registration Assistant.
+            <br><br>
+            I can help you with:
+            <br>
+            • Internship information
+            <br>
+            • Registration
+            <br>
+            • Collecting your details
+            <br>
+            • Validating your information
+            <br><br>
+            How can I help you today?
+        </div>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="user-input"
+            placeholder="Type your message..."
+        >
+
+        <button id="send-button">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+    async function sendMessage() {
+
+        const input = document.getElementById("user-input");
+
+        const message = input.value.trim();
+
+        if (message === "") {
+            return;
+        }
+
+        addMessage(message, "user-message");
+
+        input.value = "";
+
+        try {
+
+            const response = await fetch("/chat", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    message: message
+                })
+
+            });
+
+            const data = await response.json();
+
+            console.log(data);
+
+            addMessage(
+                data.response || "No response received.",
+                "bot-message"
+            );
+
+        } catch (error) {
+
+            console.error("Error:", error);
+
+            addMessage(
+                "Sorry, something went wrong. Please try again.",
+                "bot-message"
+            );
+
+        }
+
+    }
+
+
+    function addMessage(message, className) {
+
+        const chatBox = document.getElementById("chat-box");
+
+        const messageDiv = document.createElement("div");
+
+        messageDiv.className = "message " + className;
+
+        messageDiv.innerHTML = message.replace(/\n/g, "<br>");
+
+        chatBox.appendChild(messageDiv);
+
+        chatBox.scrollTop = chatBox.scrollHeight;
+
+    }
+
+
+    document
+        .getElementById("send-button")
+        .addEventListener("click", sendMessage);
+
+
+    document
+        .getElementById("user-input")
+        .addEventListener("keypress", function(event) {
+
+            if (event.key === "Enter") {
+
+                sendMessage();
+
+            }
+
+        });
+
+</script>
+```
+
+</body>
+
+</html>
