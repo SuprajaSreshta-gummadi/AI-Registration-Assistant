@@ -1,0 +1,121 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hi",
+                "hello",
+                "hey",
+                "good morning",
+                "good afternoon",
+                "good evening"
+            ],
+            "responses": [
+                "Hello! 👋 Welcome to the AI Registration Assistant. How can I help you?"
+            ]
+        },
+        {
+            "tag": "registration",
+            "patterns": [
+                "I want to register",
+                "I want to apply",
+                "I want to join the internship",
+                "start my registration",
+                "register me",
+                "how can I register",
+                "I want to sign up"
+            ],
+            "responses": [
+                "Great! I can help you complete your internship registration."
+            ]
+        },
+        {
+            "tag": "internship_info",
+            "patterns": [
+                "what is this internship",
+                "tell me about the internship",
+                "what is the internship about",
+                "explain the internship",
+                "what will I learn",
+                "what is this program"
+            ],
+            "responses": [
+                "This is a free online AI and Data Science internship focused on Python, Machine Learning, NLP, and Artificial Intelligence."
+            ]
+        },
+        {
+            "tag": "technology",
+            "patterns": [
+                "what technologies are used",
+                "what tools will I learn",
+                "what programming language is used",
+                "what is the technology stack",
+                "which technologies are required"
+            ],
+            "responses": [
+                "The main technologies include Python, NLTK or spaCy, Scikit-learn, chatbot development, and JSON-based data storage."
+            ]
+        },
+        {
+            "tag": "certificate",
+            "patterns": [
+                "will I get a certificate",
+                "is there a certificate",
+                "do you provide a certificate",
+                "certificate information"
+            ],
+            "responses": [
+                "Certificate details depend on the internship requirements and successful completion of the assigned project."
+            ]
+        },
+        {
+            "tag": "duration",
+            "patterns": [
+                "how long is the internship",
+                "what is the duration",
+                "how many days is the internship",
+                "internship duration"
+            ],
+            "responses": [
+                "The internship follows the schedule and project requirements provided by the internship program."
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "help",
+                "what can you do",
+                "how can you help me",
+                "I need assistance",
+                "guide me"
+            ],
+            "responses": [
+                "I can help you with internship information, registration, collecting your details, validating information, and confirming your registration."
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thank you",
+                "thanks",
+                "thank you so much",
+                "I appreciate your help"
+            ],
+            "responses": [
+                "You're welcome! 😊 Good luck with your internship."
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "goodbye",
+                "see you later",
+                "exit"
+            ],
+            "responses": [
+                "Goodbye! 👋 Thank you for using the AI Registration Assistant."
+            ]
+        }
+    ]
+}
